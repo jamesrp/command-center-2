@@ -1,0 +1,428 @@
+{
+  "schema_version": 3,
+  "synthetic": true,
+  "provenance": "Invented botanical garden audio tour example",
+  "project": {
+    "id": "garden-tour",
+    "title": "Botanical garden audio tour",
+    "objective": "Let visitors hear a short recording at each stop, with a transcript"
+  },
+  "workstreams": [
+    {
+      "id": "player",
+      "title": "Tour player",
+      "due": "Day 12"
+    },
+    {
+      "id": "catalog",
+      "title": "Stop catalog",
+      "due": "Day 9"
+    },
+    {
+      "id": "access",
+      "title": "Accessibility review",
+      "due": "Day 8"
+    }
+  ],
+  "work_items": [
+    {
+      "id": "W1",
+      "title": "Agree on the transcript wording rule",
+      "workstream": "access",
+      "dependencies": []
+    },
+    {
+      "id": "W2",
+      "title": "Store a transcript for each stop",
+      "workstream": "catalog",
+      "dependencies": [
+        "W1"
+      ]
+    },
+    {
+      "id": "W3",
+      "title": "Show the transcript while a recording plays",
+      "workstream": "player",
+      "dependencies": [
+        "W2"
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "player-owner",
+      "reviewer_id": "Robin Vale",
+      "generation": 1
+    },
+    {
+      "id": "catalog-owner",
+      "reviewer_id": "Sam Okoro",
+      "generation": 1
+    }
+  ],
+  "stacks": [
+    {
+      "id": "player",
+      "title": "Tour player",
+      "owner": "Tour lead",
+      "workstream": "player",
+      "artifact": {
+        "id": "p1",
+        "author": "Synthetic planner",
+        "default_enabled": false,
+        "scope_revisions": {
+          "playback": "1",
+          "transcript": "1"
+        },
+        "scope_prs": {
+          "playback": [
+            "PLAY"
+          ],
+          "transcript": [
+            "SHOW"
+          ]
+        },
+        "prs": [
+          {
+            "id": "PLAY",
+            "title": "Play one recording at a stop",
+            "intent": "Play a recording from the stop record",
+            "patch": "Synthetic patch summary: one play button",
+            "prerequisites": [],
+            "after_merge": "Nothing visible changes until the last step turns the feature on",
+            "intermediate_expectation": "The current tour keeps working"
+          },
+          {
+            "id": "SHOW",
+            "title": "Show the transcript during playback",
+            "intent": "Let visitors read along",
+            "patch": "Synthetic patch summary: one transcript panel",
+            "prerequisites": [
+              "PLAY"
+            ],
+            "after_merge": "Nothing visible changes until the last step turns the feature on",
+            "intermediate_expectation": "The current tour keeps working"
+          }
+        ]
+      },
+      "scopes": [
+        {
+          "id": "playback",
+          "title": "Playing a recording"
+        },
+        {
+          "id": "transcript",
+          "title": "Reading along"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "playback-review",
+          "scope": "playback",
+          "seat": "player-owner",
+          "approval_type": "paper",
+          "evidence_kind": "static_paper"
+        },
+        {
+          "id": "transcript-review",
+          "scope": "transcript",
+          "seat": "player-owner",
+          "approval_type": "paper",
+          "evidence_kind": "static_paper"
+        }
+      ],
+      "providers": [
+        {
+          "id": "static-paper-v1",
+          "kind": "static_paper",
+          "scopes": [
+            "stack",
+            "playback",
+            "transcript"
+          ],
+          "input": {
+            "assertions": []
+          },
+          "provenance": "Synthetic packet structure check only"
+        }
+      ]
+    },
+    {
+      "id": "catalog",
+      "title": "Stop catalog",
+      "owner": "Tour lead",
+      "workstream": "catalog",
+      "artifact": {
+        "id": "c1",
+        "author": "Synthetic planner",
+        "default_enabled": false,
+        "scope_revisions": {
+          "record": "1"
+        },
+        "scope_prs": {
+          "record": [
+            "FIELD",
+            "FILL"
+          ]
+        },
+        "prs": [
+          {
+            "id": "FIELD",
+            "title": "Add an optional transcript to the stop record",
+            "intent": "Give each stop room for a transcript",
+            "patch": "Synthetic patch summary: one optional text field",
+            "prerequisites": [],
+            "after_merge": "Nothing visible changes until the last step turns the feature on",
+            "intermediate_expectation": "The current tour keeps working"
+          },
+          {
+            "id": "FILL",
+            "title": "Fill in transcripts for existing stops",
+            "intent": "Avoid blank panels",
+            "patch": "Synthetic patch summary: one import script",
+            "prerequisites": [
+              "FIELD"
+            ],
+            "after_merge": "Nothing visible changes until the last step turns the feature on",
+            "intermediate_expectation": "The current tour keeps working"
+          }
+        ]
+      },
+      "scopes": [
+        {
+          "id": "record",
+          "title": "The stop record"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "record-review",
+          "scope": "record",
+          "seat": "catalog-owner",
+          "approval_type": "paper",
+          "evidence_kind": "static_paper"
+        }
+      ],
+      "providers": [
+        {
+          "id": "static-paper-v1",
+          "kind": "static_paper",
+          "scopes": [
+            "stack",
+            "record"
+          ],
+          "input": {
+            "assertions": []
+          },
+          "provenance": "Synthetic packet structure check only"
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "signage",
+      "title": "Path signage plan",
+      "owner": "Priya Lund",
+      "items": [
+        {
+          "id": "S1",
+          "title": "Give every stop a printed number",
+          "status": "merged"
+        },
+        {
+          "id": "S2",
+          "title": "Print a code for each stop",
+          "status": "approved",
+          "checks": "failing",
+          "reviewer": "Sam Okoro",
+          "depends_on": [
+            "S1"
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "Open the player from a printed code",
+          "status": "open",
+          "reviewer": "Robin Vale",
+          "depends_on": [
+            "S2",
+            "player/PLAY"
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "Trial: a separate transcript page",
+          "status": "absorbed",
+          "absorbed_by": "player/SHOW"
+        }
+      ]
+    }
+  ],
+  "merge_links": [
+    {
+      "before": "catalog/FIELD",
+      "after": "player/SHOW",
+      "reason": "The panel reads the new transcript field"
+    }
+  ],
+  "planning": {
+    "day": 2,
+    "units": "Days since the project started",
+    "milestones": {
+      "code_complete": 10,
+      "launch": 12
+    },
+    "contracts": {
+      "stop-record": "v2"
+    },
+    "tasks": [
+      {
+        "id": "record",
+        "title": "Stop record format",
+        "stack": "catalog"
+      },
+      {
+        "id": "panel",
+        "title": "Transcript panel",
+        "stack": "player"
+      },
+      {
+        "id": "trial-walk",
+        "title": "Trial walk with visitors"
+      },
+      {
+        "id": "codes",
+        "title": "Printed codes"
+      }
+    ],
+    "dependencies": [
+      {
+        "source": "record",
+        "target": "panel",
+        "type": "can_build_against",
+        "speculative": true,
+        "contract": "stop-record",
+        "consumed_revision": "v1"
+      },
+      {
+        "source": "panel",
+        "target": "trial-walk",
+        "type": "must_land_before",
+        "speculative": false
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "wording",
+        "question": "May transcripts leave out background sounds?",
+        "requester": "Tour lead",
+        "holder": "Accessibility team",
+        "touch_sent": 1,
+        "needed_by": 4,
+        "needed_by_label": "Day 4",
+        "expected_by": 6,
+        "expected_by_label": "Day 6",
+        "status": "waiting"
+      }
+    ],
+    "capacity": {
+      "status": "offered",
+      "owner": "Robin Vale",
+      "offer_id": "robin-days-5-6",
+      "latest_confirmation": 4,
+      "window": {
+        "start": 5,
+        "end": 6,
+        "scope": "Review the whole tour player stack together",
+        "stacks": [
+          "player"
+        ]
+      }
+    },
+    "stack_estimates": {
+      "player": {
+        "agent_ready": 3,
+        "hours_per_day": 4,
+        "launch_prep_days": 1,
+        "ordinary": {
+          "owner_wait": [
+            1,
+            2
+          ],
+          "reviewer_wait": [
+            2,
+            4
+          ],
+          "revision_wait": [
+            1,
+            2
+          ],
+          "hands_on_hours": [
+            4,
+            8
+          ]
+        },
+        "accelerated": {
+          "owner_wait": [
+            0,
+            0
+          ],
+          "reviewer_wait": [
+            0,
+            1
+          ],
+          "revision_wait": [
+            0,
+            1
+          ],
+          "hands_on_hours": [
+            4,
+            8
+          ]
+        }
+      },
+      "catalog": {
+        "agent_ready": 2,
+        "hours_per_day": 4,
+        "launch_prep_days": 1,
+        "ordinary": {
+          "owner_wait": [
+            0,
+            1
+          ],
+          "reviewer_wait": [
+            1,
+            3
+          ],
+          "revision_wait": [
+            0,
+            1
+          ],
+          "hands_on_hours": [
+            2,
+            4
+          ]
+        },
+        "accelerated": {
+          "owner_wait": [
+            0,
+            1
+          ],
+          "reviewer_wait": [
+            1,
+            3
+          ],
+          "revision_wait": [
+            0,
+            1
+          ],
+          "hands_on_hours": [
+            2,
+            4
+          ]
+        }
+      }
+    }
+  }
+}

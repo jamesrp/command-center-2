@@ -1,0 +1,159 @@
+{
+ "read_at": "2044-09-16T16:00:00Z",
+ "responses": {
+  "search/issues?q=repo%3Aclub%2Ffield-guide+is%3Apr+is%3Aopen+label%3Aoffline-guide&per_page=50": {
+   "total_count": 1,
+   "incomplete_results": false,
+   "items": [
+    {
+     "number": 41,
+     "repository_url": "https://git.example.test/api/v3/repos/club/field-guide"
+    }
+   ]
+  },
+  "repos/club/field-guide/pulls/41": {
+   "number": 41,
+   "title": "Add the offline star map index",
+   "state": "open",
+   "merged_at": null,
+   "draft": false,
+   "mergeable": true,
+   "updated_at": "2044-09-16T15:30:00Z",
+   "user": {
+    "login": "robin-fields"
+   },
+   "head": {
+    "sha": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+    "ref": "star-map",
+    "repo": {
+     "full_name": "club/field-guide"
+    }
+   },
+   "base": {
+    "ref": "main",
+    "repo": {
+     "full_name": "club/field-guide"
+    }
+   },
+   "requested_reviewers": [
+    {
+     "login": "sam-meadow"
+    }
+   ],
+   "requested_teams": []
+  },
+  "repos/club/field-guide/pulls/41/reviews?per_page=100&page=1": [
+   {
+    "user": {
+     "login": "sam-meadow"
+    },
+    "state": "APPROVED",
+    "commit_id": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "submitted_at": "2044-09-16T08:10:00Z"
+   }
+  ],
+  "repos/club/field-guide/issues/41/timeline?per_page=100&page=1": [
+   {
+    "event": "added_to_merge_queue",
+    "created_at": "2044-09-16T13:00:00Z"
+   },
+   {
+    "event": "removed_from_merge_queue",
+    "created_at": "2044-09-16T13:20:00Z"
+   },
+   {
+    "event": "committed",
+    "sha": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2"
+   }
+  ],
+  "repos/club/field-guide/commits/a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2/check-runs?per_page=100&page=1": {
+   "total_count": 2,
+   "check_runs": [
+    {
+     "name": "unit",
+     "status": "completed",
+     "conclusion": "success"
+    },
+    {
+     "name": "links",
+     "status": "completed",
+     "conclusion": "success"
+    }
+   ]
+  },
+  "repos/club/field-guide/commits/a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2/status?per_page=100&page=1": {
+   "state": "pending",
+   "total_count": 0,
+   "statuses": []
+  },
+  "repos/club/field-guide/compare/main...a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2?per_page=1&page=2": {
+   "status": "ahead",
+   "ahead_by": 2,
+   "behind_by": 0,
+   "merge_base_commit": {
+    "sha": "e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6"
+   }
+  },
+  "repos/club/handouts/pulls/7": {
+   "number": 7,
+   "title": "Redraw the tripod diagram",
+   "state": "open",
+   "merged_at": null,
+   "draft": false,
+   "mergeable": true,
+   "updated_at": "2044-09-16T15:45:00Z",
+   "user": {
+    "login": "lee-dune"
+   },
+   "head": {
+    "sha": "c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7",
+    "ref": "tripod",
+    "repo": {
+     "full_name": "club/handouts"
+    }
+   },
+   "base": {
+    "ref": "main",
+    "repo": {
+     "full_name": "club/handouts"
+    }
+   },
+   "requested_reviewers": [],
+   "requested_teams": []
+  },
+  "repos/club/handouts/pulls/7/reviews?per_page=100&page=1": [
+   {
+    "user": {
+     "login": "robin-fields"
+    },
+    "state": "CHANGES_REQUESTED",
+    "commit_id": "c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7",
+    "submitted_at": "2044-09-16T15:45:00Z"
+   }
+  ],
+  "repos/club/handouts/issues/7/timeline?per_page=100&page=1": [],
+  "repos/club/handouts/commits/c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7/check-runs?per_page=100&page=1": {
+   "total_count": 1,
+   "check_runs": [
+    {
+     "name": "spelling",
+     "status": "completed",
+     "conclusion": "success"
+    }
+   ]
+  },
+  "repos/club/handouts/commits/c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7/status?per_page=100&page=1": {
+   "state": "pending",
+   "total_count": 0,
+   "statuses": []
+  },
+  "repos/club/handouts/compare/main...c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7?per_page=1&page=2": {
+   "status": "ahead",
+   "ahead_by": 2,
+   "behind_by": 0,
+   "merge_base_commit": {
+    "sha": "e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0"
+   }
+  }
+ }
+}

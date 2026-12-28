@@ -1,0 +1,144 @@
+{
+  "artifact": {
+    "author": "Synthetic planner",
+    "default_enabled": false,
+    "id": "v1",
+    "prs": [
+      {
+        "after_merge": "Paper observation only; no functional or rollout claim",
+        "id": "R1",
+        "intent": "Bounded paper review only",
+        "intermediate_expectation": "Existing default behavior remains unchanged",
+        "patch": "Synthetic patch summary: declare one optional text field",
+        "prerequisites": [],
+        "title": "Describe one synthetic interface"
+      }
+    ],
+    "scope_prs": {
+      "review": [
+        "R1"
+      ]
+    },
+    "scope_revisions": {
+      "review": "1"
+    }
+  },
+  "planning": {
+    "capacity": {
+      "latest_confirmation": 0,
+      "offer_id": "review-unbooked",
+      "owner": "No named booking requested",
+      "status": "proposed",
+      "window": {
+        "end": 2,
+        "scope": "Unused synthetic placeholder",
+        "start": 1
+      }
+    },
+    "contracts": {},
+    "day": 0,
+    "dependencies": [],
+    "estimates": null,
+    "milestones": {
+      "code_complete": 30,
+      "launch": 40
+    },
+    "stakeholders": [
+      {
+        "expected_by": 20,
+        "expected_by_label": "J0 10:20",
+        "id": "answer",
+        "needed_by": 40,
+        "needed_by_label": "J0 10:40",
+        "question": "Review the exact paper packet",
+        "requester": "Requester A",
+        "status": "waiting",
+        "touch_sent": 0
+      }
+    ],
+    "tasks": [
+      {
+        "id": "W1",
+        "title": "Review request"
+      }
+    ],
+    "units": "Synthetic minutes from J0 10:00"
+  },
+  "project": {
+    "id": "review-assist",
+    "objective": "Inspect an exact paper request without claiming implementation or functional proof",
+    "title": "Synthetic bounded review assist"
+  },
+  "provenance": "Portable original synthetic paper-review example",
+  "providers": [
+    {
+      "id": "static-paper-v1",
+      "input": {
+        "assertions": []
+      },
+      "kind": "static_paper",
+      "provenance": "Synthetic paper structure only; no executable verification",
+      "scopes": [
+        "stack",
+        "review"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "approval_type": "paper",
+      "evidence_kind": "static_paper",
+      "id": "helper-review",
+      "request_link": {
+        "project_id": "review-assist",
+        "revision": "v1",
+        "scope": "review",
+        "stakeholder_id": "answer"
+      },
+      "scope": "review",
+      "seat": "helper"
+    },
+    {
+      "approval_type": "paper",
+      "evidence_kind": "static_paper",
+      "id": "team-review",
+      "scope": "review",
+      "seat": "owner"
+    }
+  ],
+  "reviewers": [
+    {
+      "generation": 1,
+      "id": "owner",
+      "reviewer_id": "Reviewer A"
+    },
+    {
+      "generation": 1,
+      "id": "helper",
+      "reviewer_id": "Coordinator"
+    }
+  ],
+  "schema_version": 2,
+  "scopes": [
+    {
+      "id": "review",
+      "title": "Exact review scope"
+    }
+  ],
+  "synthetic": true,
+  "work_items": [
+    {
+      "dependencies": [],
+      "id": "W1",
+      "title": "Review the exact synthetic interface packet",
+      "workstream": "review"
+    }
+  ],
+  "workstreams": [
+    {
+      "due": "J0 10:40",
+      "id": "review",
+      "title": "Bounded paper review"
+    }
+  ]
+}

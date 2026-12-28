@@ -1,0 +1,66 @@
+.tag + .tag {
+  margin-left: 0;
+}
+form label,
+fieldset {
+  display: block;
+  margin: 10px 0;
+}
+form :is(select, textarea, input:not([type='checkbox'])) {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+fieldset {
+  padding: 0;
+  border: 0;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0 14px;
+  align-items: start;
+}
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.days label {
+  margin: 4px 0;
+}
+.detail p {
+  max-width: 84ch;
+  overflow-wrap: anywhere;
+}
+.words {
+  white-space: pre-wrap;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.history {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+.history li {
+  display: grid;
+  grid-template-columns: 11.5em minmax(0, 1fr);
+  gap: 10px;
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+#new {
+  margin: 18px 0;
+}
+@media (max-width: 800px) {
+  .history li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}

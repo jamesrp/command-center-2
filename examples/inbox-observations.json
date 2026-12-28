@@ -1,0 +1,237 @@
+{
+  "observations": [
+    {
+      "source": "notes",
+      "external_id": "projection-cutoff",
+      "kind": "decision",
+      "subject": {
+        "project": "field-guide"
+      },
+      "facts": {
+        "question": "Use the projection room, or plan a paper-only session?",
+        "status": "pending",
+        "holder": "Field-guide coordinator (fictional)",
+        "requester": "Session host",
+        "due": "2044-09-16T16:00:00Z"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "explicit",
+      "link": {
+        "label": "Session plan",
+        "url": "https://docs.example.test/club/session-plan#room"
+      }
+    },
+    {
+      "source": "forge",
+      "external_id": "club/guide#7",
+      "kind": "pull_request",
+      "subject": {
+        "project": "field-guide",
+        "stack": "main"
+      },
+      "facts": {
+        "title": "Add the constellation index",
+        "state": "open",
+        "author": "Field-guide coordinator (fictional)",
+        "draft": false,
+        "base": "main",
+        "head": "a1f3",
+        "reviewers": [
+          {
+            "person": "Rowan",
+            "state": "approved",
+            "revision": "a1f3"
+          }
+        ],
+        "checks": "failing",
+        "failing_checks": [
+          "build"
+        ],
+        "mergeable": true,
+        "behind_base": true
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "link": {
+        "label": "club/guide #7",
+        "url": "https://git.example.test/club/guide/pull/7"
+      }
+    },
+    {
+      "source": "forge",
+      "external_id": "club/guide#8",
+      "kind": "pull_request",
+      "subject": {
+        "project": "field-guide",
+        "stack": "main"
+      },
+      "facts": {
+        "title": "Add the red-light page style",
+        "state": "open",
+        "author": "Field-guide coordinator (fictional)",
+        "draft": false,
+        "base": "main",
+        "head": "b2c4",
+        "reviewers": [
+          {
+            "person": "Ines",
+            "state": "requested"
+          }
+        ],
+        "checks": "passing",
+        "mergeable": true
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "link": {
+        "label": "club/guide #8",
+        "url": "https://git.example.test/club/guide/pull/8"
+      }
+    },
+    {
+      "source": "forge",
+      "external_id": "club/guide#9",
+      "kind": "pull_request",
+      "subject": {
+        "project": "field-guide",
+        "stack": "main"
+      },
+      "facts": {
+        "title": "Use the red-light style in the index",
+        "state": "open",
+        "author": "Field-guide coordinator (fictional)",
+        "draft": false,
+        "base": "main",
+        "head": "c7d1",
+        "reviewers": [
+          {
+            "person": "Ines",
+            "state": "requested"
+          }
+        ],
+        "checks": "passing",
+        "mergeable": true
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "link": {
+        "label": "club/guide #9",
+        "url": "https://git.example.test/club/guide/pull/9"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "away-ines",
+      "kind": "availability",
+      "subject": null,
+      "facts": {
+        "person": "Ines",
+        "status": "away",
+        "until": "2044-09-19T09:00:00Z"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "link": {
+        "label": "Club calendar",
+        "url": "https://docs.example.test/club/calendar"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "paper-stock",
+      "kind": "dependency",
+      "subject": {
+        "project": "field-guide"
+      },
+      "facts": {
+        "question": "Is waterproof paper in stock for the print run?",
+        "status": "waiting",
+        "holder": "Print shop",
+        "requester": "Field-guide coordinator (fictional)",
+        "nudge_at": "2044-09-17T09:00:00Z",
+        "due": "2044-09-18T17:00:00Z"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "explicit",
+      "link": {
+        "label": "Print shop thread",
+        "url": "https://threads.example.test/club/paper-stock"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "label-check",
+      "kind": "work",
+      "subject": {
+        "project": "field-guide",
+        "stack": "main",
+        "revision": "B"
+      },
+      "facts": {
+        "title": "Label spacing experiment",
+        "status": "possible_stall"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "inferred",
+      "link": {
+        "label": "Experiment notes",
+        "url": "https://docs.example.test/club/label-spacing"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "alt-text",
+      "kind": "request",
+      "subject": {
+        "project": "volunteer-handout"
+      },
+      "facts": {
+        "title": "Choose between two alt-text descriptions for the moon diagram",
+        "status": "pending",
+        "holder": "Field-guide coordinator (fictional)",
+        "requester": "Handout volunteer",
+        "unblocks": "The volunteer handout"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "explicit",
+      "link": {
+        "label": "Handout request",
+        "url": "https://docs.example.test/club/handout-alt-text"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "translation",
+      "kind": "work",
+      "subject": {
+        "project": "translation-proof"
+      },
+      "facts": {
+        "title": "Translation proof",
+        "status": "unknown"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "inferred",
+      "link": {
+        "label": "Translation notes",
+        "url": "https://docs.example.test/club/translation-proof"
+      }
+    },
+    {
+      "source": "notes",
+      "external_id": "title-font",
+      "kind": "decision",
+      "subject": {
+        "project": "field-guide"
+      },
+      "facts": {
+        "question": "Which title font should the cover use?",
+        "status": "resolved",
+        "holder": "Field-guide coordinator (fictional)",
+        "answer": "The existing one"
+      },
+      "observed_at": "2044-09-16T13:30:00Z",
+      "asked": "explicit",
+      "link": {
+        "label": "Cover notes",
+        "url": "https://docs.example.test/club/cover-font"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "actor_aliases": ["robin-fields"],
+  "sources": {
+    "github": {
+      "reader": "recorded",
+      "recordings": "github",
+      "watch": [
+        {"repository": "club/field-guide", "search": "label:offline-guide", "project": "field-guide", "stack": "main"},
+        {"repository": "club/handouts", "numbers": [7], "project": "volunteer-handout"}
+      ]
+    }
+  }
+}

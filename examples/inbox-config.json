@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "actor": "Field-guide coordinator (fictional)",
+  "as_of": "2044-09-16T14:00:00Z",
+  "github_base": "https://git.example.test",
+  "allowed_link_hosts": [
+    "git.example.test",
+    "docs.example.test",
+    "threads.example.test"
+  ],
+  "signal_file": "inbox-signals.json",
+  "projects": [
+    {
+      "id": "field-guide",
+      "journal_dir": "inbox-state/field-guide",
+      "priority": "P0",
+      "local_operations": false
+    },
+    {
+      "id": "volunteer-handout",
+      "journal_dir": "inbox-state/volunteer-handout",
+      "priority": "ancillary",
+      "local_operations": false
+    },
+    {
+      "id": "translation-proof",
+      "journal_dir": "inbox-state/translation-proof",
+      "priority": "personal",
+      "local_operations": false
+    }
+  ]
+}

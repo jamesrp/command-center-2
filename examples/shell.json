@@ -1,0 +1,168 @@
+{
+  "artifact": {
+    "author": "synthetic planner",
+    "default_enabled": false,
+    "id": "C",
+    "prs": [
+      {
+        "after_merge": "Paper merge observation only",
+        "id": "CORE",
+        "intent": "Check the JSON fixture boundary",
+        "intermediate_expectation": "JSON input survives local round-trip",
+        "patch": "Synthetic JSON round-trip fixture only; no deployed code",
+        "prerequisites": [],
+        "title": "Describe a local shell contract"
+      }
+    ],
+    "scope_prs": {
+      "shell-roundtrip": [
+        "CORE"
+      ]
+    },
+    "scope_revisions": {
+      "shell-roundtrip": "1"
+    }
+  },
+  "planning": {
+    "capacity": {
+      "latest_confirmation": 2,
+      "offer_id": "synthetic-capacity-offer-1",
+      "owner": "Example engineer (fictional)",
+      "status": "offered",
+      "window": {
+        "end": 4,
+        "protected_hours": [
+          4,
+          4
+        ],
+        "scope": "Bounded whole-contract co-build alongside lead",
+        "start": 3
+      }
+    },
+    "contracts": {
+      "contract": "v2"
+    },
+    "day": 2,
+    "dependencies": [
+      {
+        "consumed_revision": "v1",
+        "contract": "contract",
+        "source": "contract",
+        "speculative": true,
+        "target": "consumer",
+        "type": "can_build_against"
+      }
+    ],
+    "estimates": null,
+    "milestones": {
+      "code_complete": 4,
+      "launch": 5
+    },
+    "stakeholders": [
+      {
+        "expected_by": 6,
+        "expected_by_label": "D6",
+        "id": "policy-answer",
+        "needed_by": 3.5833333333333335,
+        "needed_by_label": "D3 14:00",
+        "question": "Usable scoped policy answer",
+        "status": "waiting",
+        "touch_sent": 1
+      }
+    ],
+    "tasks": [
+      {
+        "id": "contract",
+        "title": "Local shell contract"
+      },
+      {
+        "id": "consumer",
+        "title": "Independent shell consumer"
+      }
+    ],
+    "units": "synthetic scenario days; timestamps are fixture facts"
+  },
+  "project": {
+    "id": "local-shell",
+    "objective": "Record scoped evidence, human review and externally observed state separately",
+    "title": "Local command center"
+  },
+  "provenance": "Built-in local shell example",
+  "providers": [
+    {
+      "id": "static-paper-v1",
+      "input": {
+        "assertions": []
+      },
+      "kind": "static_paper",
+      "provenance": "Local synthetic packet",
+      "scopes": [
+        "stack",
+        "shell-roundtrip"
+      ]
+    },
+    {
+      "id": "shell-json-roundtrip-v1",
+      "input": {
+        "message": "local synthetic fixture"
+      },
+      "kind": "executable",
+      "provenance": "Local shell fixture; no domain behavior",
+      "scopes": [
+        "shell-roundtrip"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "approval_type": "functional",
+      "evidence_kind": "executable",
+      "id": "shell-functional",
+      "scope": "shell-roundtrip",
+      "seat": "owner"
+    }
+  ],
+  "reviewers": [
+    {
+      "generation": 1,
+      "id": "owner",
+      "reviewer_id": "Fictional shell reviewer"
+    }
+  ],
+  "schema_version": 2,
+  "scopes": [
+    {
+      "id": "shell-roundtrip",
+      "title": "Local shell JSON boundary"
+    }
+  ],
+  "synthetic": true,
+  "work_items": [
+    {
+      "dependencies": [],
+      "id": "W1",
+      "title": "Inspect the local shell fixture",
+      "workstream": "build"
+    },
+    {
+      "dependencies": [
+        "W1"
+      ],
+      "id": "W2",
+      "title": "Review exact scoped evidence",
+      "workstream": "review"
+    }
+  ],
+  "workstreams": [
+    {
+      "due": null,
+      "id": "build",
+      "title": "Build & contracts"
+    },
+    {
+      "due": null,
+      "id": "review",
+      "title": "Review & launch observation"
+    }
+  ]
+}

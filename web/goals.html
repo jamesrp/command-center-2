@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goals · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/goals.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/goals.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header><h1>Goals</h1>
+<p id="summary">Loading…</p>
+<p id="failed-merges" class="subtle"></p>
+<p id="notice" role="status" aria-live="polite"></p>
+<div id="unsent" class="uncertainty" role="status" hidden></div>
+</header>
+<main>
+<details id="new-goal"><summary>Set a goal</summary>
+<form id="create">
+<label>Agents should<select name="kind"><option value="stack">Keep pull requests moving until they have merged</option><option value="build">Build something in steps</option></select></label>
+<label>What should happen<input name="title" required maxlength="500" placeholder="Land the offline guide stack"></label>
+<label data-for="build">The steps, one on each line<textarea name="tasks" rows="6" placeholder="Read guides from a local file, with tests"></textarea></label>
+<div class="fields">
+<label>Project<select name="project"></select></label>
+<label>Code stack<input name="stack" list="stacks" autocomplete="off"><datalist id="stacks"></datalist></label>
+<label>Agents run on<select name="worker"></select></label>
+</div>
+<label data-for="stack">Or list the pull requests, from the bottom up<textarea name="pull_requests" rows="2" placeholder="owner/name#41"></textarea></label>
+<label>Anything the agents should know<textarea name="note" rows="2" maxlength="4000"></textarea></label>
+<fieldset id="limits" data-for="stack"><legend>What agents may do</legend></fieldset>
+<p class="subtle" data-for="stack">Agents push to these branches. They never merge, deploy, comment or message anyone.</p>
+<p class="subtle" data-for="build">Each step starts when the one before is done. Agents push and open draft pull requests. They ask nobody for a review, and never merge, deploy, comment or message anyone. They stop for a decision that is yours, when repeated tries at a step fail, and at the end. To decide something in between, end a step with “Ask me before going on”.</p>
+<button type="submit">Start</button>
+</form></details>
+<div id="goals"></div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review packet · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/actions.css">
+<link rel="stylesheet" href="/static/packet.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/packet.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header><h1>Review packet</h1>
+<p class="subtle" id="about">Reading…</p>
+<p id="notice" role="alert"></p>
+</header>
+<main>
+<div class="packet-layout" id="editor" hidden>
+<form class="action-form" id="form"></form>
+<section aria-labelledby="text-heading">
+<h2 id="text-heading">What they will read</h2>
+<div class="actions"><button type="button" id="copy">Copy the text</button><span id="copied" role="status"></span></div>
+<pre class="packet-text" id="text" tabindex="0"></pre>
+</section>
+</div>
+<section id="handed"></section>
+</main>
+<footer><p>Nothing here is sent. Copy the text and give it to the person yourself.</p></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Today · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/actions.css">
+<link rel="stylesheet" href="/static/inbox.css">
+<link rel="modulepreload" href="/static/common.js">
+<link rel="modulepreload" href="/static/actions.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/inbox.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header class="masthead">
+<div><h1>Today</h1>
+<p class="subtle" id="context">Loading…</p></div>
+<button id="refresh" class="quiet" type="button">Refresh</button>
+</header>
+<main>
+<p id="notice" class="warning" role="status" aria-live="polite" hidden></p>
+<div id="unsent" class="uncertainty" role="status" hidden></div>
+<div id="inbox"></div>
+</main>
+<footer class="subtle"><p>The buttons save what you decided. Nothing here merges, deploys or sends a message to a person.</p>
+<p class="keys"><kbd>j</kbd> <kbd>k</kbd> move, <kbd>Enter</kbd> opens, <kbd>a</kbd> main action, <kbd>d</kbd> done, <kbd>l</kbd> later</p></footer>
+</div>
+</body></html>

@@ -1,0 +1,71 @@
+#found {
+  max-width: 900px;
+  overflow-wrap: anywhere;
+}
+#found p {
+  max-width: 75ch;
+}
+.entry {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin: 60px;
+}
+.entry:target {
+  background: var(--accent-soft);
+}
+.entry h3 {
+  margin: 2px 0;
+}
+.said {
+  margin: 6px 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--line);
+  white-space: pre-wrap;
+}
+.agent-says {
+  margin: 8px 0;
+  padding: 8px 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.warning {
+  margin: 8px 0;
+  padding: 6px 10px;
+  background: var(--warn-soft);
+  border-radius: 6px;
+}
+.next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.diff {
+  max-height: 60vh;
+  margin: 6px 0;
+  padding: 8px 0;
+  overflow: auto;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 12px;
+  overflow-wrap: normal;
+}
+.diff span {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  padding: 0 10px;
+}
+.diff .add {
+  background: var(--good-soft);
+}
+.diff .del {
+  background: var(--bad-soft);
+}
+.diff .place,
+.diff .same {
+  color: var(--muted);
+}

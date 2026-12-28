@@ -1,0 +1,70 @@
+.actions,
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+}
+.actions button[aria-expanded='true'] {
+  background: var(--accent-soft);
+}
+button[aria-disabled='true'] {
+  opacity: 0.55;
+}
+.action-form {
+  max-width: 640px;
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.action-form .presets {
+  margin-top: 0;
+}
+.action-form label {
+  display: block;
+  margin: 8px 0;
+}
+.action-form textarea,
+.action-form input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+p.also {
+  margin: 8px 0;
+}
+.action-form label.also {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+label.also input {
+  flex: none;
+  width: auto;
+  margin: 0;
+}
+.action-message {
+  margin: 10px 0 0;
+  color: var(--bad);
+}
+.decision,
+.uncertainty,
+.warning {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+.decision {
+  background: var(--accent-soft);
+}
+.uncertainty,
+.warning {
+  background: var(--warn-soft);
+}
+.decision p {
+  margin: 2px 0;
+  white-space: pre-wrap;
+}

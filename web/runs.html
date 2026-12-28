@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/runs.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/runs.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header><h1>Agents</h1>
+<p id="summary">Loading…</p>
+<p id="notice" role="status" aria-live="polite"></p>
+<div id="unsent" class="uncertainty" role="status" hidden></div>
+</header>
+<main>
+<details id="new-run"><summary>Start an agent</summary>
+<form id="start">
+<label>Goal<textarea name="goal" rows="3" required maxlength="4000"></textarea></label>
+<div class="fields">
+<label>Project<select name="project"></select></label>
+<label>Workstream<select name="workstream"></select></label>
+<label>Code stack<select name="stack"></select></label>
+<label>Runs on<select name="worker"></select></label>
+</div>
+<label class="check"><input type="checkbox" name="repeatable"> Doing this twice, even at the same time, does no harm</label>
+<button type="submit">Start</button>
+</form></details>
+<div id="runs"></div>
+</main>
+</div>
+</body></html>

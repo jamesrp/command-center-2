@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/project.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/project.js" blocking="render"></script>
+<script type="module" src="/static/project-agents.js"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header><h1 id="title">Project</h1><p id="objective"></p>
+<div id="summary"></div>
+</header>
+<nav aria-label="Project navigation">
+<button data-nav="board">Overview</button>
+<button data-nav="order">Merge order</button>
+<button data-nav="review">Stacks</button>
+<button data-nav="planning">Dates and people</button>
+<button data-nav="history">History</button></nav>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<details id="agents" hidden></details>
+<main id="app">Loading…</main>
+</div>
+</body></html>

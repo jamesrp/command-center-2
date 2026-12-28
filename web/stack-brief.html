@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explain a stack · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/stack-brief.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/stack-brief.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<header><p id="place" class="subtle"></p><h1 id="title">Explain a stack</h1>
+<p id="summary">Loading…</p>
+<p id="notice" role="status" aria-live="polite"></p>
+</header>
+<main>
+<details id="new" hidden><summary>Write a new one</summary>
+<form id="ask">
+<p>An agent reads the code of every open pull request in this stack and explains it. That can take a while on a large stack. It is told to change nothing.</p>
+<label>Anything it should know, such as where the design is (optional)<textarea name="note" rows="3" maxlength="2000"></textarea></label>
+<label>Agent<select name="worker"></select></label>
+<div class="buttons"><button type="submit" class="primary">Start the agent</button></div>
+</form>
+</details>
+<div id="views" class="buttons" role="group" aria-label="Who it is for" hidden>
+<button type="button" data-view="you">For you</button><button type="button" data-view="reviewer">For a reviewer</button><button type="button" data-view="agent">For their agent</button>
+</div>
+<div id="brief"></div>
+</main>
+</div>
+</body></html>

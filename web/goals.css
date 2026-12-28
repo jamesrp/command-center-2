@@ -1,0 +1,141 @@
+h2 {
+  font-size: 20px;
+  margin: 0;
+}
+h3 {
+  font-size: 16px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+form label {
+  display: block;
+  margin: 10px 0;
+}
+form input,
+form select,
+form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+  font: inherit;
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  background: var(--panel);
+}
+fieldset {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+fieldset label,
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 4px 12px;
+  align-items: center;
+}
+#new-goal {
+  margin-bottom: 14px;
+}
+#new-goal[open] {
+  padding: 12px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.goal {
+  padding: 14px 16px;
+  margin: 0 0 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  scroll-margin: 60px;
+}
+.goal:target {
+  border-color: var(--accent);
+}
+.goal-head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.goal p {
+  margin: 8px 0;
+  max-width: 84ch;
+  overflow-wrap: anywhere;
+}
+.goal details {
+  margin-top: 8px;
+}
+.next {
+  margin: 8px 0 0;
+}
+.question {
+  background: var(--warn-soft);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+}
+.question p {
+  overflow-wrap: anywhere;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.pulls {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.pulls li {
+  display: grid;
+  grid-template-columns: 11px 3.6em minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 10px;
+  align-items: center;
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.pulls .swatch {
+  margin: 0;
+}
+.steps {
+  padding-left: 18px;
+}
+.folded {
+  margin-top: 20px;
+}
+.folded .goal {
+  margin-top: 10px;
+}
+.error {
+  color: var(--bad);
+}
+@media (max-width: 800px) {
+  .pulls li {
+    grid-template-columns: 11px 3.6em minmax(0, 1fr);
+  }
+  .pulls .subtle {
+    grid-column: 3;
+  }
+}
+form [hidden] {
+  display: none;
+}
+.tasks {
+  margin: 8px 0;
+  padding-left: 24px;
+}
+.tasks li {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+.tasks .now {
+  font-weight: 600;
+}
+.tasks .skipped {
+  color: var(--muted);
+}

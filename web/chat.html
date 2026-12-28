@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chat · Command center</title>
+<link rel="stylesheet" href="/static/common.css">
+<link rel="stylesheet" href="/static/chat.css">
+<link rel="modulepreload" href="/static/common.js">
+<script type="module" src="/static/shell.js" blocking="render"></script>
+<script type="module" src="/static/chat.js" blocking="render"></script>
+</head>
+<body>
+<div id="shell"></div>
+<div class="page">
+<div class="chat-bar"><h1 id="chat-title">Chat</h1>
+<button type="button" class="quiet" id="show-directions" aria-expanded="false" aria-controls="directions-panel">Direction and limits</button>
+<button type="button" id="new">New chat</button></div>
+<main>
+<section class="conversation" aria-label="Conversation">
+<p id="problem" class="problem" role="alert" hidden></p>
+<div id="messages" role="log" aria-live="off"></div>
+<div id="proposals" aria-label="Waiting for your answer"></div>
+<form id="composer">
+<label for="text" class="unseen">Message</label>
+<textarea id="text" rows="2" placeholder="Ask anything, or say what should get done"></textarea>
+<div class="buttons"><span id="status" class="subtle" role="status"></span>
+<button type="button" id="stop" hidden>Stop</button>
+<button type="submit" id="send" class="primary">Send</button></div>
+</form>
+</section>
+<aside id="directions-panel" hidden aria-labelledby="directions-title"><h2 id="directions-title">Direction and limits</h2>
+<p class="subtle">The chat follows these. It can suggest changes, but only you can save them.</p>
+<div id="directions"></div>
+</aside>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,73 @@
+.masthead {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  justify-content: space-between;
+}
+#inbox h2 {
+  margin: 14px 0 6px;
+}
+#inbox .results-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+#inbox section > h2 + .subtle {
+  margin-bottom: 8px;
+}
+.project {
+  padding: 1px 14px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 500;
+}
+.project:first-child {
+  border-radius: 8px 8px 0 0;
+}
+.inbox-card + .project {
+  border-top: 1px solid var(--line);
+}
+.project a {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 24px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.project a:hover {
+  text-decoration: underline;
+}
+.detail ul {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+.detail li {
+  margin: 3px 0;
+  overflow-wrap: anywhere;
+}
+.quiet-list {
+  padding-left: 18px;
+}
+.empty {
+  padding: 24px;
+  color: var(--muted);
+  text-align: center;
+}
+.folded {
+  margin: 14px 0;
+}
+.folded > summary {
+  padding: 6px 0;
+}
+.folded > summary strong {
+  margin-right: 6px;
+}
+@media (hover: none) {
+  .keys {
+    display: none;
+  }
+}
